@@ -9,3 +9,6 @@ result-*
 
 # Backup files
 *.bak
+
+# Host base configuration.nix
+/configuration.nix
