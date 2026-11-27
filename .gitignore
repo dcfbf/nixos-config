@@ -1,0 +1,11 @@
+# Nix build artifacts
+result
+result-*
+
+# Vim temp artifacts
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
