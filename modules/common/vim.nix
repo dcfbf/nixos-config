@@ -51,6 +51,7 @@
           vim-airline
           vim-surround
           vim-commentary
+          typst-vim
         ];
       };
     })

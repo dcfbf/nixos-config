@@ -30,5 +30,8 @@
     inxi
     ethtool
     stress-ng
+    # Applications
+    thunderbird
+    typst
   ];
 }
