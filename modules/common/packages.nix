@@ -33,5 +33,6 @@
     # Applications
     thunderbird
     typst
+    freeoffice
   ];
 }
