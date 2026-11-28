@@ -9,6 +9,7 @@
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
       ../../modules/common
+      ../../modules/T61
     ];
 
   # Use the GRUB 2 boot loader.
@@ -77,23 +78,6 @@
 
   # Allow unfree software
   nixpkgs.config.allowUnfree = true;
-
-  # Enable hardware acceleration
-  hardware.graphics.enable = true;
-
-  # Enable ZRAM
-  zramSwap = {
-    enable = true;
-    algorithm = "lz4";
-    memoryPercent = 50;
-    priority = 100;
-  };
-
-  # Enable Power settings
-  powerManagement.enable = true;
-  services.power-profiles-daemon.enable = false;
-  services.tlp.enable = true;
-  services.upower.enable = true;
 
 
   # Enable touchpad support (enabled default in most desktopManager).
