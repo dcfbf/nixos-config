@@ -51,9 +51,12 @@
   # Enable the X11 windowing system.
   services.xserver.enable = true;
 
-  # Enable the MATE Desktop Environment.
+  # Enable the xfce Desktop Environment.
   services.xserver.displayManager.lightdm.enable = true;
-  services.xserver.desktopManager.mate.enable = true;
+  services.xserver.desktopManager.xfce.enable = true;
+  environment.systemPackages = with pkgs; [
+    xfce4-whiskermenu-plugin
+  ];
 
   # Configure keymap in X11
   services.xserver.xkb = {
