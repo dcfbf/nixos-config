@@ -6,5 +6,6 @@
     vscode
     poetry
     jdk25
+    clang
   ];
 }
