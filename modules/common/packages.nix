@@ -34,5 +34,6 @@
     thunderbird
     typst
     freeoffice
+    filezilla 
   ];
 }
